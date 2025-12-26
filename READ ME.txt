@@ -1,0 +1,3 @@
+You play as Bit, a tiny, glowing cursor-shaped character who lives inside a forgotten, 90s-era desktop computer. The user has just initiated a "Disk Cleanup," and a massive, all-consuming wall of white light (the Deletion Wave) is slowly erasing the folders and files behind you.
+
+Now you must navigate through various "Directories" (levels) to reach the Cloud Drive—an external backup server that represents safety. If you don't make it, you’ll be overwritten by junk data.
